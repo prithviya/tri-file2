@@ -1,0 +1,1667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tirikala Nadi - Ancient Palm Leaf Reading</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ===== BASE STYLES ===== */
+        :root {
+            --primary-dark: #0a2540;
+            --primary-medium: #033266;
+            --primary-light: #2a5a9c;
+            --accent-gold: #d4af37;
+            --accent-light: #f5e8c8;
+            --text-dark: #1a1a1a;
+            --text-medium: #444;
+            --text-light: #666;
+            --background-light: #f8f5f0;
+            --white: #ffffff;
+            --shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+            --border-radius: 8px;
+            --transition: all 0.2s ease;
+            --border-color: #e5e7eb;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--background-light);
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        section {
+            padding: 60px 0;
+        }
+        
+        /* ===== HEADER SECTION ===== */
+        .main-header {
+            background: linear-gradient(135deg, #0a2540 0%, #033266 100%);
+            color: white;
+            padding: 30px 0 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header-content {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .header-icon {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            display: block;
+            color: var(--accent-gold);
+        }
+        
+        .header-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            line-height: 1.2;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .header-subtitle {
+            font-size: 1.4rem;
+            opacity: 0.9;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .stats-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+            padding: 20px;
+            min-width: 180px;
+        }
+        
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            margin-bottom: 8px;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        
+        /* ===== BUTTONS ===== */
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-medium);
+            color: white;
+            padding: 14px 30px;
+            border-radius: var(--border-radius);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            text-align: center;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background-color: var(--primary-dark);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-gold {
+            background-color: var(--accent-gold);
+            color: var(--primary-dark);
+        }
+        
+        .btn-gold:hover {
+            background-color: #c19b2c;
+        }
+        
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(rgba(10, 37, 64, 0.92), rgba(10, 37, 64, 0.96)), url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0 60px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            font-weight: 700;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .highlight-box {
+            background-color: rgba(212, 175, 55, 0.18);
+            border-left: 4px solid var(--accent-gold);
+            padding: 20px;
+            margin: 30px 0;
+            text-align: left;
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+        }
+        
+        .highlight-box p {
+            font-style: italic;
+            font-size: 1.2rem;
+            margin: 0;
+        }
+        
+        .phase-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .phase-card {
+            background: var(--white);
+            padding: 30px 25px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+            border-top: 4px solid var(--primary-medium);
+            position: relative;
+            transition: var(--transition);
+            color: var(--text-dark);
+        }
+        
+        .phase-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .phase-card.featured {
+            border-top: 4px solid var(--accent-gold);
+        }
+        
+        .phase-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--primary-medium);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 20px;
+        }
+        
+        .phase-card.featured .phase-icon {
+            background: var(--accent-gold);
+            color: var(--primary-dark);
+        }
+        
+        .phase-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+        }
+        
+        .phase-price {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary-medium);
+            margin: 15px 0;
+        }
+        
+        .phase-card.featured .phase-price {
+            color: var(--accent-gold);
+        }
+        
+        /* ===== STEP BY STEP PROCESS ===== */
+        .process-container {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            margin-top: 30px;
+            box-shadow: var(--shadow);
+        }
+        
+        .process-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .process-header h3 {
+            font-size: 1.6rem;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+        
+        .process-header p {
+            color: var(--text-light);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .steps-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            position: relative;
+        }
+        
+        .steps-container:before {
+            content: '';
+            position: absolute;
+            left: 40px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--accent-gold);
+            transform: translateX(-50%);
+        }
+        
+        .step {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+            position: relative;
+            padding-left: 70px;
+        }
+        
+        .step-number {
+            position: absolute;
+            left: 0;
+            width: 80px;
+            height: 80px;
+            background: var(--primary-medium);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            box-shadow: var(--shadow);
+            z-index: 2;
+        }
+        
+        .step-content {
+            flex: 1;
+            background: var(--white);
+            padding: 25px;
+            border-radius: var(--border-radius);
+            border: 1px solid var(--border-color);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        
+        .step-content h4 {
+            font-size: 1.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .step-icon {
+            font-size: 1.3rem;
+            color: var(--accent-gold);
+        }
+        
+        .step-details {
+            color: var(--text-medium);
+            line-height: 1.6;
+        }
+        
+        .step-details p {
+            margin-bottom: 12px;
+        }
+        
+        /* ===== SECTION TITLE STYLES ===== */
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary-dark);
+            margin-bottom: 12px;
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-gold);
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        
+        /* ===== PHASE SECTION ===== */
+        .phase-section {
+            background-color: var(--white);
+        }
+        
+        .phase-container-complete {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .phase-card.complete {
+            border-top: 4px solid #10b981;
+        }
+        
+        .phase-card.refund {
+            border-top: 4px solid #ef4444;
+        }
+        
+        .phase-card.complete .phase-icon {
+            background: #10b981;
+        }
+        
+        .phase-card.refund .phase-icon {
+            background: #ef4444;
+        }
+        
+        .phase-card.complete .phase-price {
+            color: #10b981;
+        }
+        
+        .phase-card.refund .phase-price {
+            color: #ef4444;
+        }
+        
+        .phase-status {
+            display: inline-block;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        
+        .status-complete {
+            background-color: #d1fae5;
+            color: #065f46;
+        }
+        
+        .status-refund {
+            background-color: #fee2e2;
+            color: #991b1b;
+        }
+        
+        .status-featured {
+            background-color: var(--accent-light);
+            color: var(--primary-dark);
+        }
+        
+        /* ===== PRICING SECTION ===== */
+        .pricing-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .pricing-section-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 100%;
+        }
+        
+        .pricing-header {
+            background-color: var(--primary-dark);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .pricing-header.gold {
+            background-color: var(--primary-medium);
+        }
+        
+        .pricing-header h3 {
+            font-size: 1.3rem;
+            margin-bottom: 6px;
+        }
+        
+        .pricing-body {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            height: calc(100% - 70px);
+        }
+        
+        .pricing-items {
+            flex: 1;
+        }
+        
+        .pricing-item {
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .pricing-item:last-child {
+            border-bottom: none;
+        }
+        
+        .item-name {
+            font-weight: 600;
+            color: var(--primary-dark);
+        }
+        
+        .item-price {
+            font-weight: 700;
+            color: var(--primary-medium);
+            font-size: 1.2rem;
+        }
+        
+        .item-price.gold {
+            color: var(--accent-gold);
+        }
+        
+        /* ===== NADI CHAPTERS SECTION ===== */
+        .chapters-section {
+            background-color: var(--background-light);
+        }
+        
+        .chapters-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .chapter-card {
+            background-color: var(--white);
+            padding: 25px 20px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--primary-medium);
+            transition: var(--transition);
+            height: 100%;
+        }
+        
+        .chapter-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+        
+        .chapter-header {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        
+        .chapter-icon {
+            font-size: 1.6rem;
+            color: var(--primary-medium);
+            flex-shrink: 0;
+            width: 32px;
+            text-align: center;
+            line-height: 1.4;
+        }
+        
+        .chapter-card h3 {
+            font-size: 1.15rem;
+            color: var(--primary-dark);
+            margin: 0;
+            line-height: 1.4;
+            font-weight: 600;
+        }
+        
+        .chapter-card p {
+            color: var(--text-medium);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin: 0;
+            margin-left: 44px;
+        }
+        
+        /* ===== FAQ SECTION ===== */
+        .faq-section {
+            background-color: var(--white);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+        
+        .faq-item {
+            background-color: var(--white);
+            margin-bottom: 12px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--primary-dark);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+        
+        .faq-question:hover {
+            background-color: var(--accent-light);
+        }
+        
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-question.active i {
+            transform: rotate(180deg);
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .faq-answer.active {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+        
+        /* ===== CTA SECTION ===== */
+        .cta-section {
+            background-color: var(--primary-dark);
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .cta-section h2 {
+            font-size: 2.4rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta-section p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        .guarantee-badge {
+            display: inline-flex;
+            align-items: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 12px 20px;
+            border-radius: 50px;
+            margin-top: 30px;
+        }
+        
+        .guarantee-badge i {
+            color: var(--accent-gold);
+            font-size: 1.3rem;
+            margin-right: 8px;
+        }
+        
+        /* ===== UTILITY ===== */
+        .tag {
+            background-color: var(--accent-gold);
+            color: var(--primary-dark);
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+        
+        .rare-tag {
+            background-color: #9333ea;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .mt-20 {
+            margin-top: 20px;
+        }
+        
+        .mt-30 {
+            margin-top: 30px;
+        }
+        
+        .mb-20 {
+            margin-bottom: 20px;
+        }
+        
+        .mb-30 {
+            margin-bottom: 30px;
+        }
+        
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1100px) {
+            .pricing-container {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .chapters-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .pricing-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .phase-container,
+            .phase-container-complete {
+                grid-template-columns: 1fr;
+            }
+            
+            .header-title {
+                font-size: 2.2rem;
+            }
+            
+            .header-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .process-container {
+                padding: 25px;
+            }
+            
+            .steps-container:before {
+                left: 35px;
+            }
+            
+            .step {
+                padding-left: 60px;
+            }
+            
+            .step-number {
+                width: 70px;
+                height: 70px;
+                font-size: 1.3rem;
+            }
+            
+            .cta-section h2 {
+                font-size: 1.8rem;
+            }
+            
+            .stats-container {
+                gap: 20px;
+            }
+            
+            .stat-item {
+                min-width: 150px;
+                padding: 15px;
+            }
+            
+            .stat-number {
+                font-size: 2.2rem;
+            }
+            
+            .chapters-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            section {
+                padding: 50px 0;
+            }
+            
+            .chapters-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .steps-container:before {
+                display: none;
+            }
+            
+            .step {
+                flex-direction: column;
+                padding-left: 0;
+                gap: 15px;
+            }
+            
+            .step-number {
+                position: relative;
+                width: 60px;
+                height: 60px;
+                font-size: 1.2rem;
+            }
+            
+            .hero {
+                padding: 60px 0 40px;
+            }
+            
+            .header-title {
+                font-size: 1.8rem;
+            }
+            
+            .header-subtitle {
+                font-size: 1.1rem;
+            }
+            
+            .stats-container {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+            
+            .stat-item {
+                width: 100%;
+                max-width: 250px;
+            }
+            
+            .chapter-header {
+                gap: 10px;
+            }
+            
+            .chapter-icon {
+                font-size: 1.5rem;
+                width: 30px;
+            }
+            
+            .chapter-card p {
+                margin-left: 40px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .btn {
+                padding: 12px 20px;
+                font-size: 0.95rem;
+            }
+            
+            .phase-price {
+                font-size: 1.8rem;
+            }
+            
+            .cta-section h2 {
+                font-size: 1.6rem;
+            }
+            
+            .header-icon {
+                font-size: 2.8rem;
+            }
+            
+            .chapter-header {
+                gap: 8px;
+            }
+            
+            .chapter-icon {
+                font-size: 1.4rem;
+                width: 28px;
+            }
+            
+            .chapter-card h3 {
+                font-size: 1.1rem;
+            }
+            
+            .chapter-card p {
+                margin-left: 36px;
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- ===== MAIN HEADER ===== -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-icon">📜</div>
+                <h1 class="header-title">Is Your Life Already Written on a Sacred Palm Leaf?</h1>
+                <p class="header-subtitle">Discover your past, present &amp; future through 2000-year-old Nadi astrology</p>
+                
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Years Heritage</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">10,000+</span>
+                        <span class="stat-label">Lives Transformed</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">85%</span>
+                        <span class="stat-label">Accuracy</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Was Your Destiny Written Centuries Ago?</h2>
+                <p>Discover if your life story is recorded on ancient palm leaves. Only those destined will find their true record.</p>
+                
+                <div class="highlight-box">
+                    <p>"Without sharing any details, they accurately described my life's key moments and relationships."</p>
+                    <p style="text-align: right; margin-top: 10px; font-style: normal;">— Maya R., Bangalore</p>
+                </div>
+                
+                <div class="phase-container">
+                    <div class="phase-card">
+                        <div class="phase-icon">1</div>
+                        <h3>Phase One: Discovery</h3>
+                        <div class="phase-price">₹501</div>
+                        <p>Search for your ancient record</p>
+                        <p><strong>100% refund if no record found</strong></p>
+                        <a href="#process" class="btn mt-20">Begin Discovery</a>
+                    </div>
+                    
+                    <div class="phase-card featured">
+                        <div class="phase-icon">2</div>
+                        <h3>Phase Two: Exploration</h3>
+                        <div class="phase-price">From ₹3,500</div>
+                        <p>Detailed life reading (if record found)</p>
+                        <p><strong>Audio recording included</strong></p>
+                        <a href="#pricing" class="btn btn-gold mt-20">View Options</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STEP BY STEP PROCESS ===== -->
+    <section id="process">
+        <div class="container">
+            <div class="section-title">
+                <h2>Step-by-Step Discovery Process</h2>
+                <p>Exactly How Your Palm Leaf is Found and Read</p>
+            </div>
+            
+            <div class="process-container">
+                <div class="process-header">
+                    <h3>Step 1: Leaf Finding Process</h3>
+                    <p><strong>Important:</strong> This is not a prediction session. It only verifies whether your palm leaf exists. If matched, your leaf points to the continuation chapter for Step 2.</p>
+                </div>
+                
+                <div class="steps-container">
+                    <!-- Step 1 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span>1</span>
+                        </div>
+                        <div class="step-content">
+                            <h4><i class="fas fa-credit-card step-icon"></i> Pay ₹501 for Leaf Finding</h4>
+                            <div class="step-details">
+                                <p>This covers the search process only. If no leaf is found, ₹501 is fully refunded. No predictions are given at this stage.</p>
+                                <p><strong>Payment Options:</strong> India: UPI/Bank Transfer • International: PayPal</p>
+                                <div class="text-center mt-20">
+                                    <a href="#" class="btn btn-gold">Book Step 1 — ₹501</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span>2</span>
+                        </div>
+                        <div class="step-content">
+                            <h4><i class="fas fa-fingerprint step-icon"></i> Submit Thumb Impression</h4>
+                            <div class="step-details">
+                                <p><strong>Right thumb for men / Left thumb for women</strong> on white paper using blue ink.</p>
+                                <p>Send a clear, well-lit photo via WhatsApp. This unique imprint helps identify your specific record.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span>3</span>
+                        </div>
+                        <div class="step-content">
+                            <h4><i class="fas fa-search step-icon"></i> Bundle Search</h4>
+                            <div class="step-details">
+                                <p>Using your thumb impression, our astrologer shortlists the most likely bundle of palm leaves that may contain your record.</p>
+                                <p>This focused approach increases the chances of finding your specific leaf.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span>4</span>
+                        </div>
+                        <div class="step-content">
+                            <h4><i class="fas fa-calendar-alt step-icon"></i> Schedule Leaf Finding Session</h4>
+                            <div class="step-details">
+                                <p>Within 24 hours, we contact you to schedule a convenient time for your live Google Meet session.</p>
+                                <p>We work according to your schedule for maximum convenience.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 5 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span>5</span>
+                        </div>
+                        <div class="step-content">
+                            <h4><i class="fas fa-video step-icon"></i> Live Google Meet — Leaf Search</h4>
+                            <div class="step-details">
+                                <p>The astrologer reads candidate leaves from the bundle and you answer quick yes/no questions until your exact leaf is identified.</p>
+                                <p><strong>Important:</strong> No predictions are provided at this stage. This is purely a matching process.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 6 -->
+                    <div class="step">
+                        <div class="step-number">
+                            <span>6</span>
+                        </div>
+                        <div class="step-content">
+                            <h4><i class="fas fa-check-circle step-icon"></i> Outcome</h4>
+                            <div class="step-details">
+                                <p><strong>If matched:</strong> Your leaf confirms identity and leads to the continuation chapter for Step 2 (Full Life Reading).</p>
+                                <p><strong>If not matched:</strong> Your ₹501 is fully refunded. No further charges apply.</p>
+                                <div class="mt-20">
+                                    <p><em>Approximately 70-80% of sincere seekers find their leaf. Only those with a true match proceed to Step 2.</em></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 2 Pricing Info -->
+                <div class="process-header mt-30">
+                    <h3>Step 2: Full Life Reading (Only if Leaf is Found)</h3>
+                    <p>Detailed present, past, and future guidance. From marriage and career to health and remedies, every aspect is covered in your personalized reading.</p>
+                </div>
+                
+                <div class="phase-container-complete mt-30">
+                    <div class="phase-card complete">
+                        <div class="phase-icon"><i class="fas fa-check-circle"></i></div>
+                        <h3>Step 1 Complete</h3>
+                        <div class="phase-price">₹501</div>
+                        <p>Leaf Finding Process</p>
+                        <p><strong>Pay Today</strong></p>
+                        <div class="phase-status status-complete">Completed</div>
+                    </div>
+                    
+                    <div class="phase-card refund">
+                        <div class="phase-icon"><i class="fas fa-times-circle"></i></div>
+                        <h3>No Leaf Found</h3>
+                        <div class="phase-price">100%</div>
+                        <p>Full Refund of ₹501</p>
+                        <p><strong>No Risk Guarantee</strong></p>
+                        <div class="phase-status status-refund">Else Move to step 2</div>
+                    </div>
+                    
+                    <div class="phase-card featured">
+                        <div class="phase-icon"><i class="fas fa-star"></i></div>
+                        <h3>Step 2 (If Leaf Found)</h3>
+                        <div class="phase-price">₹3,500+</div>
+                        <p>Full Life Reading</p>
+                        <p><strong>Separate Fee</strong></p>
+                        <div class="phase-status status-featured">Separate Fee</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING SECTION ===== -->
+    <section id="pricing" class="phase-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Complete Reading Packages</h2>
+                <p>Choose the perfect reading for your spiritual journey</p>
+            </div>
+            
+            <div class="pricing-container">
+                <!-- BASIC LIFE READING -->
+                <div class="pricing-section-card">
+                    <div class="pricing-header">
+                        <h3>Basic Life Reading</h3>
+                        <p>Essential Guidance &amp; Life Direction</p>
+                    </div>
+                    
+                    <div class="pricing-body">
+                        <div class="pricing-items">
+                            <div class="pricing-item">
+                                <div class="item-name">Agastya Nadi</div>
+                                <div class="item-price">₹4,750</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Bhogar Nadi</div>
+                                <div class="item-price">₹5,960</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Thirumoolar Nadi</div>
+                                <div class="item-price">₹6,450</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Vashishta Nadi</div>
+                                <div class="item-price">₹7,958</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Shiva Nadi <span class="tag">Most Popular</span></div>
+                                <div class="item-price gold">₹5,200</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Kakabhushundi Nadi</div>
+                                <div class="item-price">₹6,000</div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center mt-30">
+                            <a href="#" class="btn">Book Basic Reading</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- ULTRA DETAILED READING -->
+                <div class="pricing-section-card">
+                    <div class="pricing-header gold">
+                        <h3>Ultra Detailed Reading</h3>
+                        <p>14 Chapters • Family Analysis • Extended Guidance</p>
+                    </div>
+                    
+                    <div class="pricing-body">
+                        <div class="pricing-items">
+                            <div class="pricing-item">
+                                <div class="item-name">Agastya Ultra</div>
+                                <div class="item-price gold">₹20,150</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Vashishta Ultra</div>
+                                <div class="item-price gold">₹28,800</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Bhogar Ultra</div>
+                                <div class="item-price gold">₹26,256</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Thirumoolar Ultra</div>
+                                <div class="item-price gold">₹29,500</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Shiva Ultra <span class="tag">Best Value</span></div>
+                                <div class="item-price gold">₹22,000</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Kakabhushundi Ultra</div>
+                                <div class="item-price gold">₹28,500</div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center mt-30">
+                            <a href="#" class="btn btn-gold">Book Detailed Reading</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- KARMA REMEDIES PACKAGE -->
+                <div class="pricing-section-card">
+                    <div class="pricing-header" style="background: #2c5282;">
+                        <h3>Karma Remedies Package</h3>
+                        <p>Life Reading + Personalized Remedies</p>
+                    </div>
+                    
+                    <div class="pricing-body">
+                        <div class="pricing-items">
+                            <div class="pricing-item">
+                                <div class="item-name">Agastya with Remedies</div>
+                                <div class="item-price">₹22,500</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Bhogar with Remedies</div>
+                                <div class="item-price">₹28,500</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Thirumoolar with Remedies</div>
+                                <div class="item-price">₹30,500</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Vashishta with Remedies</div>
+                                <div class="item-price">₹32,500</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Shiva with Remedies <span class="tag">Recommended</span></div>
+                                <div class="item-price" style="color: #2c5282;">₹26,500</div>
+                            </div>
+                            
+                            <div class="pricing-item">
+                                <div class="item-name">Kakabhushundi with Remedies</div>
+                                <div class="item-price">₹32,500</div>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center mt-30">
+                            <a href="#" class="btn" style="background: #2c5282;">Book Remedies Package</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- RARE NADI READINGS -->
+            <div class="pricing-section-card mt-30">
+                <div class="pricing-header" style="background: linear-gradient(135deg, #9333ea, #7c3aed);">
+                    <h3>Rare &amp; Specialized Readings</h3>
+                    <p>Ultra Detailed • Limited Availability • Specialized Guidance</p>
+                </div>
+                
+                <div class="pricing-body">
+                    <div class="pricing-items">
+                        <div class="pricing-item">
+                            <div class="item-name">Atri Nadi <span class="rare-tag">Rare</span></div>
+                            <div class="item-price" style="color: #9333ea;">₹28,000</div>
+                        </div>
+                        
+                        <div class="pricing-item">
+                            <div class="item-name">Surya Kala Nadi <span class="rare-tag">Solar</span></div>
+                            <div class="item-price" style="color: #9333ea;">Contact for Price</div>
+                        </div>
+                        
+                        <div class="pricing-item">
+                            <div class="item-name">Chandra Kala Nadi <span class="rare-tag">Lunar</span></div>
+                            <div class="item-price" style="color: #9333ea;">Contact for Price</div>
+                        </div>
+                        
+                        <div class="pricing-item">
+                            <div class="item-name">Idaikarttar Nadi <span class="rare-tag">Special</span></div>
+                            <div class="item-price" style="color: #9333ea;">Contact for Price</div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-30">
+                        <a href="#" class="btn" style="background: #9333ea;">Inquire About Rare Sessions</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-30">
+                <p><strong>Note:</strong> All Phase 2 readings include complete audio recording of your session. Remedies package includes personalized guidance for karmic correction.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NADI CHAPTERS SECTION ===== -->
+    <section id="chapters" class="chapters-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Complete 15 Chapters of Nadi Reading</h2>
+                <p>Comprehensive Life Analysis Across All Aspects - What Your Palm Leaf Reveals</p>
+            </div>
+            
+            <div class="chapters-grid">
+                <!-- Chapter 1 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">1</div>
+                        <h3>Personal Identity & Life Summary</h3>
+                    </div>
+                    <p>Your name, parents' names, birthplace, and general life overview as recorded centuries ago.</p>
+                </div>
+                
+                <!-- Chapter 2 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">2</div>
+                        <h3>Education & Career Path</h3>
+                    </div>
+                    <p>Academic achievements, career progression, business ventures, and professional success indicators.</p>
+                </div>
+                
+                <!-- Chapter 3 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">3</div>
+                        <h3>Marriage & Relationships</h3>
+                    </div>
+                    <p>Marriage timing, spouse characteristics, relationship harmony, and family life predictions.</p>
+                </div>
+                
+                <!-- Chapter 4 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">4</div>
+                        <h3>Health & Well-being</h3>
+                    </div>
+                    <p>Health patterns, potential concerns, and wellness guidance for different life stages.</p>
+                </div>
+                
+                <!-- Chapter 5 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">5</div>
+                        <h3>Wealth & Financial Fortune</h3>
+                    </div>
+                    <p>Wealth accumulation, financial opportunities, property matters, and monetary stability.</p>
+                </div>
+                
+                <!-- Chapter 6 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">6</div>
+                        <h3>Children & Legacy</h3>
+                    </div>
+                    <p>Children information, their future, family lineage, and generational blessings.</p>
+                </div>
+                
+                <!-- Chapter 7 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">7</div>
+                        <h3>Spiritual Growth & Past Lives</h3>
+                    </div>
+                    <p>Soul journey, spiritual practices, past life connections, and karmic lessons.</p>
+                </div>
+                
+                <!-- Chapter 8 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">8</div>
+                        <h3>Karmic Remedies & Solutions</h3>
+                    </div>
+                    <p>Personalized mantras, rituals, gemstones, and spiritual practices for life improvement.</p>
+                </div>
+                
+                <!-- Chapter 9 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">9</div>
+                        <h3>Major Life Events & Milestones</h3>
+                    </div>
+                    <p>Significant life transitions, milestone ages, and pivotal moments in your journey.</p>
+                </div>
+                
+                <!-- Chapter 10 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">10</div>
+                        <h3>Travel & Foreign Connections</h3>
+                    </div>
+                    <p>International opportunities, foreign relations, and beneficial travel directions.</p>
+                </div>
+                
+                <!-- Chapter 11 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">11</div>
+                        <h3>Social Status & Recognition</h3>
+                    </div>
+                    <p>Social standing, reputation, honors, awards, and public recognition.</p>
+                </div>
+                
+                <!-- Chapter 12 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">12</div>
+                        <h3>Family & Ancestral Matters</h3>
+                    </div>
+                    <p>Extended family relationships, ancestral blessings, and family karma resolution.</p>
+                </div>
+                
+                <!-- Chapter 13 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">13</div>
+                        <h3>Legal Matters & Disputes</h3>
+                    </div>
+                    <p>Legal affairs, property disputes, and guidance for conflict resolution.</p>
+                </div>
+                
+                <!-- Chapter 14 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">14</div>
+                        <h3>Hidden Enemies & Challenges</h3>
+                    </div>
+                    <p>Identification of obstacles, hidden challenges, and protection from negative influences.</p>
+                </div>
+                
+                <!-- Chapter 15 -->
+                <div class="chapter-card">
+                    <div class="chapter-header">
+                        <div class="chapter-icon">15</div>
+                        <h3>Life Purpose & Final Years</h3>
+                    </div>
+                    <p>Life mission, spiritual purpose, and insights about later life stages and legacy.</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-30">
+                <p><strong>Basic Reading:</strong> First 8 chapters | <strong>Ultra Detailed:</strong> All 15 chapters | <strong>Remedies Package:</strong> Includes personalized solutions for each area</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ SECTION ===== -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything You Need to Know About Nadi Astrology</p>
+            </div>
+            
+            <div class="faq-container">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How accurate is Nadi astrology compared to regular astrology?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nadi astrology is considered far more precise than regular astrology because it doesn't rely on current planetary positions. Instead, it reads your specific life details that were written centuries ago based on your unique thumb impression. The accuracy rate for sincere seekers who find their leaf is approximately 85-90%.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What if my palm leaf is not found?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>If your palm leaf is not found during the search process, you receive a 100% refund of the ₹501 search fee. Approximately 20-30% of seekers don't find their leaf initially, which could mean your record is in a different Nadi branch or you may need to try again at another time when your energies align.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How long does the entire process take?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The leaf finding process (Phase 1) typically takes 3-7 days from payment to completion. If your leaf is found, the detailed reading (Phase 2) is scheduled within 1-2 weeks. Each reading session lasts 2-3 hours depending on the package chosen.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can Nadi predict exact dates and times of events?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, Nadi astrology often provides specific time periods (like months or specific ages) for major life events. However, remember that free will can influence timing to some extent. The readings give strong indications but not absolute certainties, as your choices can accelerate or delay predicted events.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is the session recorded? Can I share it with family?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, all Phase 2 reading sessions are audio recorded and the recording is provided to you. You're welcome to share it with immediate family members. Many find it helpful to revisit the recording months or years later as predictions unfold.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 6 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What makes different Nadi types (Agastya, Shiva, etc.) unique?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Different Nadi types were written by different sages with varying focuses. For example, Agastya Nadi is excellent for career and material success, Shiva Nadi for spiritual growth, and Vashishta Nadi for family and relationships. Your thumb impression naturally guides you to the appropriate Nadi type.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 7 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How do I know if this is authentic Nadi astrology?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Authentic Nadi astrology follows these markers: 1) Uses thumb impression for identification, 2) Doesn't ask for birth details initially, 3) Provides specific verifiable details about your life, 4) The reader reads from actual palm leaves (shown during session), 5) There's no pressure to purchase additional services.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 8 -->
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What's the difference between Basic and Ultra Detailed readings?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Basic reading covers 8 key life aspects (approx 2 hours), while Ultra Detailed covers all 15 chapters including deeper analysis of family, past lives, and future generations (3+ hours). Ultra Detailed also includes more specific timing predictions and comprehensive remedy guidance for each chapter.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-30">
+                <p><strong>Still have questions?</strong> <a href="#" style="color: var(--primary-medium); text-decoration: none; font-weight: 600;">Contact our support team</a> for personalized assistance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FINAL CTA ===== -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Begin Your Spiritual Discovery Today</h2>
+            <p>Take the first step to discover if your life's journey is recorded in the ancient palm leaves. If confirmed, gain profound insights into your past, present, and future.</p>
+            
+            <div style="display: flex; justify-content: center; gap: 15px; margin-top: 30px; flex-wrap: wrap;">
+                <a href="#" class="btn btn-gold" style="font-size: 1.1rem; padding: 16px 35px;">
+                    <i class="fas fa-search" style="margin-right: 8px;"></i>Start Phase One — ₹501
+                </a>
+                <a href="#pricing" class="btn" style="font-size: 1.1rem; padding: 16px 35px;">
+                    <i class="fas fa-star" style="margin-right: 8px;"></i>View Reading Packages
+                </a>
+                <a href="#chapters" class="btn" style="font-size: 1.1rem; padding: 16px 35px; background-color: var(--white); color: var(--primary-dark);">
+                    <i class="fas fa-book" style="margin-right: 8px;"></i>View 15 Chapters
+                </a>
+            </div>
+            
+            <div class="guarantee-badge">
+                <i class="fas fa-shield-alt"></i>
+                <div>
+                    <strong>100% Refund Guarantee • Complete Audio Recording • Ethical Guidance</strong>
+                    <p style="font-size: 0.85rem; margin-top: 5px;">Phase One fully refunded if no leaf match is found • Authentic ancient process covering all 15 life aspects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // ===== SMOOTH SCROLLING =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 70,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // ===== BACK TO TOP BUTTON =====
+        const backToTopBtn = document.createElement('button');
+        backToTopBtn.innerHTML = '<i class="fas fa-chevron-up"></i>';
+        backToTopBtn.style.cssText = `
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 45px;
+            height: 45px;
+            background-color: var(--primary-medium);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            z-index: 1000;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        `;
+        document.body.appendChild(backToTopBtn);
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 400) {
+                backToTopBtn.style.opacity = '1';
+            } else {
+                backToTopBtn.style.opacity = '0';
+            }
+        });
+        
+        // ===== FAQ TOGGLE FUNCTIONALITY =====
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isActive = answer.classList.contains('active');
+                
+                // Close all other FAQ answers
+                document.querySelectorAll('.faq-answer').forEach(ans => {
+                    ans.classList.remove('active');
+                });
+                
+                // Remove active class from all questions
+                document.querySelectorAll('.faq-question').forEach(q => {
+                    q.classList.remove('active');
+                });
+                
+                // If this answer wasn't active, open it
+                if (!isActive) {
+                    answer.classList.add('active');
+                    question.classList.add('active');
+                }
+            });
+        });
+        
+        // ===== SIMPLE MOBILE TOUCH OPTIMIZATION =====
+        if ('ontouchstart' in window) {
+            // Prevent zoom on double-tap
+            let lastTouchEnd = 0;
+            document.addEventListener('touchend', function(event) {
+                const now = (new Date()).getTime();
+                if (now - lastTouchEnd <= 300) {
+                    event.preventDefault();
+                }
+                lastTouchEnd = now;
+            }, false);
+        }
+    </script>
+</body>
+</html>
